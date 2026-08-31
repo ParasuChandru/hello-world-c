@@ -1,0 +1,27 @@
+# Compiled C files
+*.o
+*.exe
+*.out
+*.a
+*.so
+*.dylib
+
+# Executables
+hello_world
+hello_world.exe
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
